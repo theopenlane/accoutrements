@@ -80,10 +80,13 @@ github.com/theopenlane/beacon v0.4.2 h1:Gd0vT+BWf1bqrp6y9Gm6uSUzFD4Vxrh1ks8CGONC
 github.com/theopenlane/beacon v0.4.2/go.mod h1:u1sHujlyoJGKGrdR2m9ewamteKKy5sYlrTz99ajlRPo=
 github.com/theopenlane/core v1.34.0 h1:2tJN64ppo3LQlky4q/5jy1JxCIbdWms23v6AGuoXMxk=
 github.com/theopenlane/core v1.34.0/go.mod h1:cSpWnPDweResm75+snMKsJRx7j1hDa1QLOWqbTQWzy8=
+github.com/theopenlane/core/v2 v2.21.4/go.mod h1:D7ihLtvYdO1Rbo2LQzX20DvmcV+pNn9xwzdfBpbXTN8=
 github.com/theopenlane/echox v0.3.0 h1:uwOKEw+r1utGQoOR6dZQqAVuY5j8TcasqnTwO5+rMsA=
 github.com/theopenlane/echox v0.3.0/go.mod h1:yTrXnj7s3VNIg0FCvB7Dut2Elr+LqJKU/nruxx1E1cM=
 github.com/theopenlane/utils v0.7.4 h1:3R+Mg8rh6xwZ/2itWPOdEn0kW9ZyUygJ0pB1xWxffO0=
 github.com/theopenlane/utils v0.7.4/go.mod h1:MThjVD/86ERwVyCu5g7yZqfz+r7AO9fRvsPZUh9xpl0=
+github.com/theopenlane/utils v0.7.6 h1:pt4FQ0axTqJc4nQqcmxqHt6lTWJla9Ll+N3+nRwsnVk=
+github.com/theopenlane/utils v0.7.6/go.mod h1:hyxvhVl+Rt9Lsm0DiwzxyHkoQvCT+KC78gBRaXORO3c=
 github.com/valyala/bytebufferpool v1.0.0 h1:GqA5TC/0021Y/b9FG4Oi9Mr3q7XYx6KllzawFIhcdPw=
 github.com/valyala/bytebufferpool v1.0.0/go.mod h1:6bBcMArwyJ5K/AmCkWv1jt77kVWyCJ6HpOuEn7z0Csc=
 github.com/valyala/fasttemplate v1.2.2 h1:lxLXG0uE3Qnshl9QyaK6XJxMXlQZELvChBOCmQD0Loo=
