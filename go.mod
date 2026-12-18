@@ -13,6 +13,7 @@ require (
 	github.com/stoewer/go-strcase v1.4.0
 	github.com/theopenlane/beacon v0.4.2
 	github.com/theopenlane/core v1.34.0
+	github.com/theopenlane/core/v2 v2.21.4
 )
 
 require (
@@ -37,7 +38,7 @@ require (
 	github.com/pb33f/ordered-map/v2 v2.3.2 // indirect
 	github.com/rs/zerolog v1.35.1 // indirect
 	github.com/theopenlane/echox v0.3.0 // indirect
-	github.com/theopenlane/utils v0.7.4 // indirect
+	github.com/theopenlane/utils v0.7.6 // indirect
 	github.com/valyala/bytebufferpool v1.0.0 // indirect
 	github.com/valyala/fasttemplate v1.2.2 // indirect
 	go.opentelemetry.io/auto/sdk v1.2.2 // indirect
